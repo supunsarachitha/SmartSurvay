@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.3] - 2026-12-05
+
+Dependency updates. Nothing changes in how SmartSurvey behaves, and there is no migration.
+
+### Security
+
+- The website build script (`scripts/pages`) uses dompurify 3.5.1 instead of 3.4.17
+  ([GHSA-qm7q-q8h9-jg8q](https://github.com/advisories/GHSA-qm7q-q8h9-jg8q),
+  [GHSA-hrxw-jjj6-2g2j](https://github.com/advisories/GHSA-hrxw-jjj6-2g2j), high) and ws 8.23.1 instead of 8.22.0
+  ([GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr), high). Build tooling only; it is not part of
+  the application or its container image.
+
+### Changed
+
+- Entity Framework Core, ASP.NET Core Identity/diagnostics/health-check EF packages, Microsoft.Extensions.Identity.Stores
+  and the `dotnet-ef` tool 10.0.14 (Identity.Stores 10.0.12) → 10.0.15; QuestPDF 2026.9.1 → 2026.9.2;
+  QRCoder 1.8.1 → 1.9.0.
+- Test packages: Microsoft.AspNetCore.Mvc.Testing 10.0.14 → 10.0.15; bunit 2.14.0 → 2.15.2; xunit.v3 4.0.2 → 4.0.4;
+  coverlet.MTP 10.1.0 → 10.1.1; Microsoft.Testing.Extensions.TrxReport 2.5.1 → 2.5.3.
+
 ## [2.1.2] - 2026-11-07
 
 Dependency updates. Nothing changes in how SmartSurvey behaves, and there is no migration.
